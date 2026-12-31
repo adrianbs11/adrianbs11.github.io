@@ -5,10 +5,16 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Adrian Barquero-Sanchez</title>
 <meta name="claude:search" content="Academic homepage of Adrian Barquero-Sanchez, a number theorist and professor at the Universidad de Costa Rica. It lists his research interests, publications and preprints with links, his academic genealogy as a tree from Littlewood down to his own students, talks and events, teaching and contact details. A single scrolling page with a serif typeface, a jade accent, a drawing of the modular tessellation with CM points, and light and dark themes.">
-<meta name="description" content="Adrian Barquero-Sanchez, Professor of Mathematics at the Universidad de Costa Rica. Number theory, arithmetic statistics, elliptic curves, L-functions, Faltings heights and complex multiplication.">
+<meta name="description" content="Adrian Barquero-Sanchez, Professor of Mathematics at the Universidad de Costa Rica. Research in algebraic and analytic number theory and arithmetic statistics.">
+<link rel="canonical" href="https://adrianbs11.github.io/">
 <meta property="og:title" content="Adrian Barquero-Sanchez">
 <meta property="og:description" content="Professor of Mathematics, Universidad de Costa Rica. Number theory and arithmetic statistics.">
 <meta property="og:type" content="website">
+<meta property="og:url" content="https://adrianbs11.github.io/">
+<meta property="og:image" content="https://adrianbs11.github.io/assets/photo.jpg">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"Person","name":"Adrian Barquero-Sanchez","url":"https://adrianbs11.github.io/","image":"https://adrianbs11.github.io/assets/photo.jpg","jobTitle":"Professor of Mathematics","affiliation":{"@type":"CollegeOrUniversity","name":"Universidad de Costa Rica"},"alumniOf":[{"@type":"CollegeOrUniversity","name":"Texas A&M University"},{"@type":"CollegeOrUniversity","name":"Universidad de Costa Rica"}],"knowsAbout":["Number theory","Arithmetic statistics","Elliptic curves","L-functions","Complex multiplication"]}
+</script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;1,6..72,400;1,6..72,500&display=swap" rel="stylesheet">
@@ -63,7 +69,8 @@ h1,h2,h3{font-family:var(--display);font-weight:500;text-wrap:balance;margin:0}
 <style>
 .intro{padding:64px 0 56px}
 .intro .wrap{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,.75fr);gap:48px;align-items:center}
-.intro h1{font-size:clamp(2.4rem,6vw,3.6rem);line-height:1.05;letter-spacing:-.015em}
+.intro h1{font-size:clamp(2rem,4.6vw,3.1rem);line-height:1.05;letter-spacing:-.015em}
+.intro h1 .nb{white-space:nowrap}
 .role{font:400 1rem/1.5 var(--ui);color:var(--muted);margin:14px 0 26px}
 .role strong{color:var(--ink);font-weight:500}
 .lede{max-width:34em;margin:0 0 26px}
@@ -81,8 +88,8 @@ figure.curve figcaption{font:400 .8rem/1.5 var(--ui);color:var(--muted);text-ali
   <div class="wrap">
     <div>
       <!-- PHOTO: save your portrait as assets/photo.jpg and it appears here. If the file is missing, nothing is shown. -->
-      <img class="portrait" src="assets/photo.jpg" alt="Adrian Barquero-Sanchez with his dog" width="600" height="800" onerror="this.remove()">
-      <h1>Adrian Barquero-Sanchez</h1>
+      <img class="portrait" src="assets/photo.jpg" alt="Adrian Barquero-Sanchez with his dog" width="600" height="800" onerror="if(!this.dataset.retried){this.dataset.retried=1;this.src='assets/photo.jpg?r=1'}else{this.remove()}">
+      <h1>Adrian <span class="nb">Barquero-Sanchez</span></h1>
       <p class="role"><strong>Professor of Mathematics</strong><br>Escuela de Matemática, Universidad de Costa Rica</p>
       <p class="lede">I work in algebraic and analytic number theory. Most of my recent research is in arithmetic statistics: I study how elliptic curves and number fields are distributed, and how their invariants behave across families.</p>
       <ul class="links">
@@ -304,7 +311,6 @@ figure.curve figcaption{font:400 .8rem/1.5 var(--ui);color:var(--muted);text-ali
 .leaf{display:flex;flex-direction:column;align-items:center;padding:0 5px}
 .leaf .node{width:100%;padding:8px 8px}
 .leaf .node b{font-size:1rem}
-.tree-note{font:400 .8rem/1.5 var(--ui);color:var(--muted);margin:26px 0 0;text-align:center}
 @media (max-width:640px){
   .leaves{display:block;max-width:330px}
   .leaves::before{left:16px;right:50%}
@@ -359,7 +365,6 @@ figure.curve figcaption{font:400 .8rem/1.5 var(--ui);color:var(--muted);text-ali
           <div class="leaf"><div class="stem"></div><div class="node"><b>Daniel Mora-Mora</b><span>M.Sc. Universidad de Costa Rica<br>Expected 2027</span></div></div>
         </div>
       </div>
-      <p class="tree-note">Doctoral lineage as recorded by the <a href="https://mathgenealogy.org/id.php?id=91579">Mathematics Genealogy Project</a>.</p>
     </div>
   </div>
 </section>
